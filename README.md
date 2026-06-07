@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi there 👋, I'm Vedanti
+Cloud Computing Student | AWS Enthusiast | AI & Full-Stack Developer
 
-<!--
-**vmedge/vmedge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Computer Science & Engineering student specializing in Cloud Computing. I have hands-on experience with AWS services and enjoy building scalable applications, deploying cloud infrastructure, and exploring DevOps automation. I'm passionate about AI, cloud technologies, and creating impactful solutions to real-world problems.
 
-Here are some ideas to get you started:
+🚀 About Me
+🎓 B.Tech CSE (Cloud Computing Specialization)
+☁️ Experienced with AWS Cloud Services
+🔧 Interested in Cloud Infrastructure, DevOps & Automation
+🤖 Exploring Artificial Intelligence & Machine Learning
+💻 Full-Stack Development Enthusiast
+📚 Continuously learning Cloud Security, DevOps, and AI Technologies
+🚀 Building projects that solve real-world problems
+💻 Tech Stack
+Cloud & DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AWS • EC2 • S3 • IAM • VPC • Route 53 • CloudWatch • Git • GitHub
+
+Programming Languages
+
+Python • Java • C++ • JavaScript
+
+Web Development
+
+HTML • CSS • JavaScript • React
+
+Databases
+
+MySQL • MongoDB
+
+Tools
+
+VS Code • GitHub • Postman • Figma
+
+🏆 Certifications
+AWS Cloud Practitioner Essentials
+DevOps on AWS
+Introduction to Cloud Computing
+Python Programming
+📈 Current Focus
+Cloud Engineering
+AWS Architecture
+DevOps & Infrastructure Automation
+Cloud Security
+Artificial Intelligence
+Full-Stack Development
+
